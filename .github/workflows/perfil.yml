@@ -1,0 +1,46 @@
+name: Atualiza perfil (cobrinha e painel)
+
+on:
+  schedule:
+    - cron: "0 9 * * *"   # todo dia, 6h no horário de Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: perfil
+  cancel-in-progress: true
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Jogo da cobrinha no gráfico de contribuições
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/cobrinha.svg?color_snake=#c94f7c&color_dots=#f3e9ee,#f9d3e0,#f4a6bf,#e0789f,#c94f7c
+            dist/cobrinha-escuro.svg?palette=github-dark&color_snake=#f4a6bf&color_dots=#161b22,#4a2a3a,#7a3d5a,#b45a82,#f4a6bf
+
+      - name: Painel de atividade
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python3 .github/scripts/painel.py
+
+      - name: Publica na branch output
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Atualiza cobrinha e painel"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output

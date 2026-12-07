@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="172" viewBox="0 0 420 172" role="img" aria-label="Agente de notas fiscais">
+<style>.c{animation:up .8s ease both}@keyframes up{from{opacity:0;transform:translateY(10px)}}@media (prefers-reduced-motion:reduce){.c{animation:none}}</style>
+<g class="c" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+<defs><clipPath id="k"><rect x="1" y="1" width="418" height="170" rx="16"/></clipPath></defs>
+<rect x="1" y="1" width="418" height="170" rx="16" fill="#ffffff"/>
+<rect x="1" y="1" width="8" height="170" fill="#c94f7c" clip-path="url(#k)"/>
+<rect x="1" y="1" width="418" height="170" rx="16" fill="none" stroke="#f4a6bf"/>
+<text x="24" y="40" font-size="21" font-weight="700" fill="#2c2f4a">Agente de notas fiscais</text>
+<rect x="290" y="20" width="106" height="24" rx="12" fill="#2c2f4a"/>
+<text x="343" y="37" font-size="12" text-anchor="middle" fill="#fff">app online</text>
+<text x="24" y="76" font-size="15" fill="#555a78">Qual fornecedor recebeu mais?</text>
+<text x="24" y="98" font-size="15" fill="#555a78">Qual item teve maior quantidade?</text>
+<rect x="24" y="128" width="65" height="26" rx="13" fill="#c94f7c" fill-opacity=".22"/><text x="57" y="146" font-size="13" text-anchor="middle" fill="#2c2f4a">Python</text><rect x="97.19999999999999" y="128" width="65" height="26" rx="13" fill="#c94f7c" fill-opacity=".22"/><text x="130" y="146" font-size="13" text-anchor="middle" fill="#2c2f4a">pandas</text><rect x="170.39999999999998" y="128" width="90" height="26" rx="13" fill="#c94f7c" fill-opacity=".22"/><text x="215" y="146" font-size="13" text-anchor="middle" fill="#2c2f4a">Streamlit</text><rect x="268.2" y="128" width="32" height="26" rx="13" fill="#c94f7c" fill-opacity=".22"/><text x="284" y="146" font-size="13" text-anchor="middle" fill="#2c2f4a">IA</text>
+</g></svg>

@@ -1,35 +1,71 @@
+<a href="https://thalissakezia.github.io"><img src="assets/banner.svg" alt="Thalissa Silva · Análise de Dados & BI" width="100%"></a>
+
 <p align="center">
-  <img src="banner.svg" alt="Thalissa Silva · Análise de Dados & BI" width="100%">
+  <a href="https://thalissakezia.github.io"><b>Currículo</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/thalissakezia"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="#projetos-de-dados"><b>Projetos</b></a>
 </p>
 
-### Análise de dados, indicadores e BI: do controle ao insight
+Trabalhei com rotina administrativa e vendas na RealJF Soluções Financeiras (2022–2024), onde acompanhava metas em planilhas que eu mesma montava. Ali aprendi que um indicador só serve se o dado por trás dele estiver certo. Hoje levo isso para análise de dados e BI.
 
-Trabalhei com rotina administrativa e vendas na RealJF Soluções Financeiras (2022–2024), onde acompanhava metas em planilhas que eu mesma montava. Foi ali que aprendi que um indicador só serve se o dado por trás dele estiver certo. Hoje levo isso para análise de dados e BI.
-
-**Como eu trabalho:** primeiro confiro o dado (tipos, valores ausentes, repetidos, totais que batem), depois calculo o indicador e só então monto o relatório ou o painel.
-
-**Ferramentas:** Excel · SQL · Power BI · Python (pandas) · Streamlit · GitHub Actions
-
-[Currículo](https://thalissakezia.github.io) · [LinkedIn](https://www.linkedin.com/in/thalissakezia)
+<p align="center"><img src="assets/ferramentas.svg" alt="Ferramentas: Excel, SQL, Power BI, Python, pandas, Streamlit, GitHub Actions" width="92%"></p>
 
 ## Projetos de dados
 
-| Projeto | Pergunta de negócio que responde | O que mostra |
-|---|---|---|
-| [Agente de notas fiscais](https://github.com/thalissakezia/agente_notas_fiscais) | Qual fornecedor recebeu mais? Qual item teve maior quantidade? (planilhas de notas fiscais, curso I2A2) · [Usar](https://agentedecsv.streamlit.app) | Consolidação de bases, totais e agrupamentos, resposta que avisa quando o dado não existe |
-| [Otimizador de preços](https://github.com/thalissakezia/otimizador-de-precos-ia) | Qual preço sugerir e qual margem fica, a partir de custo e concorrência? | Cálculo de margem, modelo simples de previsão e relatório para download, com a limitação dos dados explicada |
-| [Análise de lojas](https://github.com/thalissakezia/analise-lojas-vendas) | Qual de quatro lojas vender, olhando faturamento, categorias, avaliação e frete? | Comparação de indicadores e recomendação justificada |
-| [AI Data Insight](https://github.com/thalissakezia/AI-Data-Insight) | Esse CSV está pronto para análise? | Checagem de qualidade: tipos, ausentes, estatísticas e relatório |
-| [Job Radar](https://github.com/thalissakezia/thalissa-job-radar) | Quais vagas novas combinam com meu perfil hoje? | Coleta de 4 fontes, remoção de repetidas, pontuação e execução automática 3 vezes ao dia |
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/thalissakezia/agente_notas_fiscais"><img src="assets/card-notas-fiscais.svg" alt="Agente de notas fiscais" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/thalissakezia/otimizador-de-precos-ia"><img src="assets/card-precos.svg" alt="Otimizador de preços" width="100%"></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/thalissakezia/analise-lojas-vendas"><img src="assets/card-lojas.svg" alt="Análise de lojas" width="100%"></a></td>
+<td><a href="https://github.com/thalissakezia/AI-Data-Insight"><img src="assets/card-qualidade.svg" alt="AI Data Insight" width="100%"></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/thalissakezia/thalissa-job-radar"><img src="assets/card-job-radar.svg" alt="Job Radar" width="100%"></a></td>
+<td><a href="https://github.com/thalissakezia/editor-pdf"><img src="assets/card-editor-pdf.svg" alt="Editor de PDF" width="100%"></a></td>
+</tr>
+</table>
 
-## Outros projetos
+<details>
+<summary><b>Como eu trabalho com dados</b> (clique para abrir)</summary>
+<br>
 
-- [Editor de PDF](https://github.com/thalissakezia/editor-pdf): troca textos de um PDF mantendo a fonte, sem enviar o arquivo para servidor. [Abrir](https://thalissakezia.github.io/editor-pdf/)
-- [Flateka](https://github.com/thalissakezia/flateka-site): site de serviços digitais para pequenos negócios.
+1. **Confiro o dado primeiro:** tipos, valores ausentes, linhas repetidas e totais que batem com a origem.
+2. **Calculo o indicador** que responde à pergunta do negócio, e não o contrário.
+3. **Monto o relatório ou o painel** e deixo claro o que o dado não permite afirmar.
 
-## Formação
+</details>
+
+<details>
+<summary><b>Formação</b></summary>
+<br>
 
 - Pós-graduação em Business Intelligence, Big Data e Inteligência Artificial · Universidade Focus · 2025
 - Análise e Desenvolvimento de Sistemas · Universidade Estácio de Sá
 - Oracle Next Education (ONE): Data Science e IA · Alura · 2025
 - Power BI e Análise de Dados · CECIERJ · em andamento
+
+</details>
+
+<details>
+<summary><b>Outros projetos</b></summary>
+<br>
+
+- [Flateka](https://github.com/thalissakezia/flateka-site): site de serviços digitais para pequenos negócios.
+- [Playora](https://github.com/thalissakezia/playora): mini jogos com ranking ao vivo para a família. [Jogar](https://playora-game.web.app)
+
+</details>
+
+## Atividade
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/thalissakezia/thalissakezia/output/painel.svg" alt="Painel de atividade: contribuições, sequência de dias e linguagens" width="100%">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thalissakezia/thalissakezia/output/cobrinha-escuro.svg">
+    <img src="https://raw.githubusercontent.com/thalissakezia/thalissakezia/output/cobrinha.svg" alt="Cobrinha comendo o gráfico de contribuições" width="100%">
+  </picture>
+</p>
