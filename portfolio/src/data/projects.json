@@ -55,8 +55,8 @@
     ],
     "contexto": "Desafio de Data Science da Alura (Oracle Next Education).",
     "repo": "https://github.com/thalissakezia/analise-lojas-vendas",
-    "demo": "https://thalissakezia.github.io/analise-lojas-vendas/",
-    "demoNota": null,
+    "demo": null,
+    "demoNota": "A demonstração no GitHub Pages está sendo ativada; o link aparece aqui quando estiver no ar.",
     "status": {
       "rotulo": "Concluído",
       "tipo": "concluido"
@@ -125,8 +125,8 @@
     ],
     "contexto": null,
     "repo": "https://github.com/thalissakezia/otimizador-de-precos-ia",
-    "demo": "https://thalissakezia.github.io/otimizador-de-precos-ia/",
-    "demoNota": null,
+    "demo": null,
+    "demoNota": "A demonstração no GitHub Pages está sendo ativada; o link aparece aqui quando estiver no ar.",
     "status": {
       "rotulo": "Publicado",
       "tipo": "online"

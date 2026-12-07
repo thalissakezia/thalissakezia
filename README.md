@@ -35,7 +35,7 @@ Antes disso, trabalhei com rotina administrativa e vendas na RealJF Soluções F
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/thalissakezia/analise-lojas-vendas"><img src="assets/cards/card-lojas.svg" alt="Análise de vendas de 4 lojas: qual loja vender. Python, pandas, Matplotlib, Seaborn. Concluído." width="100%"></a>
-<br><sub><a href="https://github.com/thalissakezia/analise-lojas-vendas">Repositório</a> · <a href="https://thalissakezia.github.io/analise-lojas-vendas/">Abrir o painel</a></sub>
+<br><sub><a href="https://github.com/thalissakezia/analise-lojas-vendas">Repositório</a></sub>
 </td>
 </tr>
 <tr>
@@ -45,7 +45,7 @@ Antes disso, trabalhei com rotina administrativa e vendas na RealJF Soluções F
 </td>
 <td valign="top">
 <a href="https://github.com/thalissakezia/otimizador-de-precos-ia"><img src="assets/cards/card-precos.svg" alt="Preço Certo: calculadora de preço e margem para pequenos vendedores. HTML, CSS e JavaScript. Publicado." width="100%"></a>
-<br><sub><a href="https://github.com/thalissakezia/otimizador-de-precos-ia">Repositório</a> · <a href="https://thalissakezia.github.io/otimizador-de-precos-ia/">Abrir a calculadora</a></sub>
+<br><sub><a href="https://github.com/thalissakezia/otimizador-de-precos-ia">Repositório</a></sub>
 </td>
 </tr>
 <tr>
