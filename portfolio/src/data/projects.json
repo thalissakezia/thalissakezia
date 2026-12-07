@@ -1,0 +1,203 @@
+[
+  {
+    "slug": "notas-fiscais",
+    "nome": "Agente de notas fiscais",
+    "resumo": "Perguntas em português sobre planilhas de notas fiscais, com respostas calculadas a partir dos dados.",
+    "problema": "Quem trabalha no backoffice financeiro recebe planilhas de notas com centenas de linhas e precisa responder perguntas rápidas. Montar uma tabela dinâmica para cada pergunta toma tempo.",
+    "objetivo": "Responder perguntas como \"qual fornecedor recebeu o maior valor?\" sem precisar montar a análise à mão, e avisar quando a resposta não está nos dados.",
+    "funcionalidades": [
+      "Recebe um ou mais arquivos CSV (cabeçalho e itens das notas) e consolida as bases com pandas.",
+      "Interpreta a pergunta em linguagem natural e responde com base em totais e agrupamentos.",
+      "Avisa quando a informação não existe na planilha, em vez de inventar uma resposta.",
+      "A IA recebe só um resumo calculado dos dados e não executa código no servidor."
+    ],
+    "tecnologias": [
+      "Python",
+      "pandas",
+      "Streamlit",
+      "LangChain",
+      "Groq (modelo de linguagem)"
+    ],
+    "contexto": "Projeto do curso Agentes Autônomos com Redes Generativas (I2A2 Academy).",
+    "repo": "https://github.com/thalissakezia/agente_notas_fiscais",
+    "demo": "https://agentedecsv.streamlit.app",
+    "demoNota": "Hospedagem gratuita do Streamlit: se o app estiver parado, ele leva alguns segundos para acordar.",
+    "status": {
+      "rotulo": "Publicado",
+      "tipo": "online"
+    },
+    "categoria": "IA aplicada a dados",
+    "imagem": "images/notas-fiscais.webp",
+    "card": "card-notas-fiscais",
+    "imagemPequena": "images/notas-fiscais-640.webp",
+    "imagemAlt": "Capa do Agente de notas fiscais: pergunta sobre fornecedores e totais calculados por fornecedor"
+  },
+  {
+    "slug": "lojas",
+    "nome": "Análise de vendas de 4 lojas",
+    "resumo": "Comparação de faturamento, categorias, avaliação, frete e geografia de quatro lojas para recomendar qual vender.",
+    "problema": "O dono de uma rede com quatro lojas precisa decidir qual delas vender, com base em dados de vendas e não em impressão.",
+    "objetivo": "Comparar as lojas pelos mesmos indicadores e chegar a uma recomendação objetiva, explicando o que os dados permitem e o que não permitem afirmar.",
+    "funcionalidades": [
+      "Quatro bases (uma por loja) carregadas, conferidas e consolidadas com pandas.",
+      "Indicadores lado a lado: faturamento, participação, avaliação média, frete médio, categorias e estados.",
+      "Painel interativo no navegador, com gráficos em SVG feitos sem bibliotecas.",
+      "Relatório final com a recomendação: vender a Loja 4, com menor faturamento e avaliação abaixo da média."
+    ],
+    "tecnologias": [
+      "Python",
+      "pandas",
+      "Matplotlib",
+      "Seaborn",
+      "Folium",
+      "Google Colab",
+      "HTML, CSS e JavaScript"
+    ],
+    "contexto": "Desafio de Data Science da Alura (Oracle Next Education).",
+    "repo": "https://github.com/thalissakezia/analise-lojas-vendas",
+    "demo": "https://thalissakezia.github.io/analise-lojas-vendas/",
+    "demoNota": null,
+    "status": {
+      "rotulo": "Concluído",
+      "tipo": "concluido"
+    },
+    "categoria": "Análise e BI",
+    "imagem": "images/lojas.webp",
+    "imagemPequena": "images/lojas-640.webp",
+    "imagemAlt": "Capa do painel: qual das quatro lojas vender, com indicadores de faturamento por loja",
+    "card": "card-lojas"
+  },
+  {
+    "slug": "ai-data-insight",
+    "nome": "AI Data Insight",
+    "resumo": "Envie um CSV e veja se os dados estão confiáveis: tipos, valores ausentes e estatísticas, com relatório e modelo de previsão.",
+    "problema": "Antes de qualquer análise é preciso saber se a base tem valores faltando, colunas com tipo errado ou distribuições estranhas. Fazer essa checagem à mão a cada arquivo é repetitivo.",
+    "objetivo": "Dar um diagnóstico rápido da qualidade de uma base e permitir explorar e modelar os dados sem escrever código.",
+    "funcionalidades": [
+      "Diagnóstico da base: tipos, valores ausentes e estatísticas de cada coluna.",
+      "Relatório em linguagem natural gerado por IA, com download em .txt.",
+      "Chat sobre o conjunto de dados.",
+      "Modelo de regressão ou classificação treinado no app, com download do modelo (.pkl) e do gráfico.",
+      "Previsões em dados novos a partir de um modelo salvo, com download em .csv."
+    ],
+    "tecnologias": [
+      "Python",
+      "pandas",
+      "scikit-learn",
+      "Matplotlib",
+      "Seaborn",
+      "Streamlit",
+      "Groq (modelo de linguagem)"
+    ],
+    "contexto": null,
+    "repo": "https://github.com/thalissakezia/AI-Data-Insight",
+    "demo": "https://thalissakezia-ai-data-insight-app-n6o1ns.streamlit.app/",
+    "demoNota": "Hospedagem gratuita do Streamlit: se o app estiver parado, ele leva alguns segundos para acordar.",
+    "status": {
+      "rotulo": "Publicado",
+      "tipo": "online"
+    },
+    "categoria": "Qualidade de dados",
+    "imagem": "images/ai-data-insight.webp",
+    "card": "card-qualidade",
+    "imagemPequena": "images/ai-data-insight-640.webp",
+    "imagemAlt": "Capa do AI Data Insight: tabela de valores ausentes por coluna"
+  },
+  {
+    "slug": "preco-certo",
+    "nome": "Preço Certo",
+    "resumo": "Calculadora de preço e margem para pequenos vendedores, com as taxas da Shopee e do Mercado Livre.",
+    "problema": "Pequenos comércios costumam definir preço no olho e só descobrem a margem real no fim do mês.",
+    "objetivo": "Mostrar o menor preço que entrega a margem desejada em cada canal de venda, com o detalhamento de para onde vai cada real.",
+    "funcionalidades": [
+      "Calcula o preço mínimo para a margem desejada na Shopee, no Mercado Livre (Clássico e Premium) e na venda direta.",
+      "Simula o lucro de um preço que a pessoa já pratica.",
+      "Taxas por faixa de preço editáveis; tudo é calculado no navegador.",
+      "Testes automáticos do cálculo.",
+      "A primeira versão (Streamlit + scikit-learn, a partir de uma planilha de produtos) continua no repositório."
+    ],
+    "tecnologias": [
+      "HTML, CSS e JavaScript",
+      "Node.js (testes)",
+      "Python",
+      "Streamlit",
+      "scikit-learn"
+    ],
+    "contexto": null,
+    "repo": "https://github.com/thalissakezia/otimizador-de-precos-ia",
+    "demo": "https://thalissakezia.github.io/otimizador-de-precos-ia/",
+    "demoNota": null,
+    "status": {
+      "rotulo": "Publicado",
+      "tipo": "online"
+    },
+    "categoria": "Indicadores de negócio",
+    "imagem": "images/precos.webp",
+    "imagemPequena": "images/precos-640.webp",
+    "imagemAlt": "Capa da calculadora Preço Certo: quanto cobrar para sobrar dinheiro",
+    "card": "card-precos"
+  },
+  {
+    "slug": "job-radar",
+    "nome": "Job Radar",
+    "resumo": "Pipeline que coleta vagas de quatro fontes, padroniza os campos, remove repetidas e calcula a compatibilidade com cada perfil de currículo.",
+    "problema": "Buscar vagas em várias plataformas todos os dias gera resultados repetidos e não diz qual versão do currículo combina com cada vaga.",
+    "objetivo": "Automatizar a coleta e entregar um relatório só com vagas novas, com uma nota de compatibilidade e o nível de confiança dessa nota.",
+    "funcionalidades": [
+      "Coleta de Gupy, FreeHire, LinkedIn e Indeed.",
+      "Padronização de modalidade, salário e cidade, e remoção de vagas repetidas.",
+      "Indicador de compatibilidade com pontos atendidos e lacunas; confiança baixa quando a descrição vem incompleta.",
+      "Execução automática três vezes ao dia pelo GitHub Actions, com testes antes de cada execução."
+    ],
+    "tecnologias": [
+      "Python",
+      "requests",
+      "python-jobspy",
+      "GitHub Actions",
+      "pytest"
+    ],
+    "contexto": null,
+    "repo": "https://github.com/thalissakezia/thalissa-job-radar",
+    "demo": null,
+    "demoNota": null,
+    "status": {
+      "rotulo": "Em uso, em evolução",
+      "tipo": "evolucao"
+    },
+    "categoria": "Automação e ETL",
+    "imagem": null,
+    "card": "card-job-radar"
+  },
+  {
+    "slug": "editor-pdf",
+    "nome": "Editor de PDF com a mesma fonte",
+    "resumo": "Troca textos dentro de um PDF mantendo fonte, tamanho e cor, sem enviar o arquivo para nenhum servidor.",
+    "problema": "Corrigir um nome ou uma data em um PDF costuma quebrar a formatação ou exigir enviar o documento para um site de terceiros.",
+    "objetivo": "Editar o texto no próprio aparelho, com a fonte mais parecida possível com a original.",
+    "funcionalidades": [
+      "Aplicativo web instalável (PWA) que funciona offline depois da primeira visita.",
+      "Toque num texto, escreva o novo e aplique; também troca o mesmo texto em várias partes.",
+      "Mostra qual fonte foi usada e avisa quando o texto novo ficou mais largo que o original.",
+      "Script em Python (PyMuPDF) para fazer as trocas pelo terminal."
+    ],
+    "tecnologias": [
+      "HTML, CSS e JavaScript",
+      "PWA (service worker)",
+      "Python",
+      "PyMuPDF"
+    ],
+    "contexto": null,
+    "repo": "https://github.com/thalissakezia/editor-pdf",
+    "demo": "https://thalissakezia.github.io/editor-pdf/",
+    "demoNota": null,
+    "status": {
+      "rotulo": "Publicado",
+      "tipo": "online"
+    },
+    "categoria": "Ferramenta",
+    "imagem": "images/editor-pdf.webp",
+    "card": "card-editor-pdf",
+    "imagemPequena": "images/editor-pdf-640.webp",
+    "imagemAlt": "Capa do Editor de PDF: trecho de documento com um nome substituído na mesma fonte"
+  }
+]

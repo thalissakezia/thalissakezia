@@ -12,9 +12,10 @@ from collections import Counter
 
 USER = os.environ.get("GH_USER", "thalissakezia")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
-FONT = "'Segoe UI','Helvetica Neue',Arial,sans-serif"
-INK, PINK, ROSE, SKY, GOLD, MUTED = "#2c2f4a", "#c94f7c", "#f4a6bf", "#a9d4f0", "#f5c76a", "#555a78"
-CORES = [PINK, SKY, GOLD, ROSE, "#7c6fd0", "#8fc9a8"]
+FONT = "'Space Grotesk','Segoe UI','Helvetica Neue',Arial,sans-serif"
+# Paleta DATA//FLUX (ver identidade/README.md)
+INK, PINK, ROSE, SKY, GOLD, MUTED = "#E8F0EF", "#48F0C1", "#20282B", "#1D9F89", "#123A35", "#849397"
+CORES = ["#48F0C1", "#1D9F89", "#E8F0EF", "#849397", "#2E6B60", "#20282B"]
 NOMES = {"Jupyter Notebook": "Notebooks", "HTML": "HTML", "CSS": "CSS"}
 
 
@@ -64,7 +65,7 @@ def svg(n_repos, linguagens, total, dias):
     g = ""
     for i, (v, rot) in enumerate(tiles):
         x, y = 24 + (i % 2) * 196, 62 + (i // 2) * 84
-        g += (f'<g class="k" style="animation-delay:{i*.15:.2f}s"><rect x="{x}" y="{y}" width="184" height="72" rx="12" fill="#fdf7f9" stroke="{ROSE}"/>'
+        g += (f'<g class="k" style="animation-delay:{i*.15:.2f}s"><rect x="{x}" y="{y}" width="184" height="72" rx="12" fill="#080B0D" stroke="{ROSE}"/>'
               f'<text x="{x+16}" y="{y+34}" font-size="24" font-weight="800" fill="{INK}">{html.escape(v)}</text>'
               f'<text x="{x+16}" y="{y+56}" font-size="12.5" fill="{MUTED}">{rot}</text></g>')
     soma = sum(linguagens.values()) or 1
@@ -86,11 +87,11 @@ def svg(n_repos, linguagens, total, dias):
 @media (prefers-reduced-motion:reduce){{.k,.seg{{animation:none}}}}</style>
 <defs><clipPath id="cb"><rect x="{x0}" y="70" width="{w}" height="16" rx="8"/></clipPath></defs>
 <g font-family="{FONT}">
-<rect x="1" y="1" width="838" height="238" rx="18" fill="#fff" stroke="{ROSE}"/>
+<rect x="1" y="1" width="838" height="238" rx="16" fill="#171D20" stroke="{ROSE}"/>
 <text x="24" y="40" font-size="18" font-weight="700" fill="{INK}">Atividade no GitHub</text>
 <text x="{x0}" y="40" font-size="18" font-weight="700" fill="{INK}">Linguagens nos meus projetos</text>
 {g}
-<g clip-path="url(#cb)"><rect x="{x0}" y="70" width="{w}" height="16" fill="#f3e9ee"/>{barra}</g>
+<g clip-path="url(#cb)"><rect x="{x0}" y="70" width="{w}" height="16" fill="#20282B"/>{barra}</g>
 {leg}
 <text x="816" y="226" font-size="11" text-anchor="end" fill="{MUTED}">dados públicos do GitHub · atualizado em {hoje}</text>
 </g></svg>'''

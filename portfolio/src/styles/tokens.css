@@ -1,0 +1,33 @@
+/* DATA//FLUX: tokens de design. Mesmas cores de src/config/flux.ts e identidade/gerar.py. */
+:root {
+  --preto: #080b0d;
+  --grafite: #171d20;
+  --grafite-2: #20282b;
+  --ciano: #48f0c1;
+  --verde: #1d9f89;
+  --verde-escuro: #123a35;
+  --branco: #e8f0ef;
+  --cinza: #849397;
+
+  /* papéis */
+  --fundo: var(--preto);
+  --superficie: var(--grafite);
+  --borda: var(--grafite-2);
+  --texto: var(--branco);
+  --texto-2: #a3b0b3; /* cinza um pouco mais claro para parágrafos longos (contraste 8:1 no preto) */
+  --texto-3: var(--cinza);
+  --destaque: var(--ciano);
+
+  --fonte-titulo: "Space Grotesk Variable", "Space Grotesk", "Segoe UI", Arial, sans-serif;
+  --fonte-mono: "JetBrains Mono Variable", "JetBrains Mono", Consolas, monospace;
+
+  --raio: 12px;
+  --raio-p: 6px;
+  --container: 1180px;
+  --margem: clamp(20px, 5vw, 56px);
+  --secao-y: clamp(88px, 12vw, 160px);
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --rapido: 180ms;
+  --medio: 420ms;
+}

@@ -1,52 +1,91 @@
-<a href="https://thalissakezia.github.io"><img src="assets/banner.svg" alt="Thalissa Silva · Análise de Dados & BI" width="100%"></a>
+<a href="https://thalissakezia.github.io/portfolio/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-fallback.png">
+    <img src="assets/banner.svg" alt="Thalissa Silva · DATA//FLUX: Explorando dados. Construindo possibilidades." width="100%">
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://thalissakezia.github.io"><b>Currículo</b></a> &nbsp;·&nbsp;
+  <a href="https://thalissakezia.github.io/portfolio/"><b>Portfólio</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/thalissakezia"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="#projetos-de-dados"><b>Projetos</b></a>
+  <a href="https://thalissakezia.github.io"><b>Currículo</b></a> &nbsp;·&nbsp;
+  <a href="mailto:thalissakezia.ti@gmail.com"><b>E-mail</b></a>
 </p>
 
-Trabalhei com rotina administrativa e vendas na RealJF Soluções Financeiras (2022–2024), onde acompanhava metas em planilhas que eu mesma montava. Ali aprendi que um indicador só serve se o dado por trás dele estiver certo. Hoje levo isso para análise de dados e BI.
+### Sobre
 
-<p align="center"><img src="assets/ferramentas.svg" alt="Ferramentas: Excel, SQL, Power BI, Python, pandas, Streamlit, GitHub Actions" width="92%"></p>
+Sou formada em Análise e Desenvolvimento de Sistemas, com pós-graduação em Business Intelligence, Big Data e Inteligência Artificial. Estou direcionando minha carreira para análise de dados, BI, indicadores e automação.
 
-## Projetos de dados
+Antes disso, trabalhei com rotina administrativa e vendas na RealJF Soluções Financeiras (2022–2024). Atualizava, conferia e consolidava dados em planilhas e sistemas, e montei minhas próprias planilhas para acompanhar metas e projetar resultados. Foi ali que aprendi que um indicador só serve se o dado por trás dele estiver certo.
+
+### Onde atuo
+
+**Análise de dados** · tratamento, conferência e consolidação de bases<br>
+**Indicadores e BI** · metas, relatórios e painéis<br>
+**Automação** · rotinas que coletam, padronizam e entregam dados sozinhas<br>
+**IA aplicada** · perguntas em linguagem natural sobre dados calculados
+
+### Projetos em destaque
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/thalissakezia/agente_notas_fiscais"><img src="assets/card-notas-fiscais.svg" alt="Agente de notas fiscais" width="100%"></a></td>
-<td width="50%"><a href="https://github.com/thalissakezia/otimizador-de-precos-ia"><img src="assets/card-precos.svg" alt="Otimizador de preços" width="100%"></a></td>
+<td width="50%" valign="top">
+<a href="https://github.com/thalissakezia/agente_notas_fiscais"><img src="assets/cards/card-notas-fiscais.svg" alt="Agente de notas fiscais: perguntas em português sobre planilhas de notas fiscais. Python, pandas, Streamlit, LangChain. Publicado." width="100%"></a>
+<br><sub><a href="https://github.com/thalissakezia/agente_notas_fiscais">Repositório</a> · <a href="https://agentedecsv.streamlit.app">Abrir o app</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/thalissakezia/analise-lojas-vendas"><img src="assets/cards/card-lojas.svg" alt="Análise de vendas de 4 lojas: qual loja vender. Python, pandas, Matplotlib, Seaborn. Concluído." width="100%"></a>
+<br><sub><a href="https://github.com/thalissakezia/analise-lojas-vendas">Repositório</a> · <a href="https://thalissakezia.github.io/analise-lojas-vendas/">Abrir o painel</a></sub>
+</td>
 </tr>
 <tr>
-<td><a href="https://github.com/thalissakezia/analise-lojas-vendas"><img src="assets/card-lojas.svg" alt="Análise de lojas" width="100%"></a></td>
-<td><a href="https://github.com/thalissakezia/AI-Data-Insight"><img src="assets/card-qualidade.svg" alt="AI Data Insight" width="100%"></a></td>
+<td valign="top">
+<a href="https://github.com/thalissakezia/AI-Data-Insight"><img src="assets/cards/card-qualidade.svg" alt="AI Data Insight: diagnóstico de qualidade de um CSV, relatório e modelo de previsão. Python, pandas, scikit-learn. Publicado." width="100%"></a>
+<br><sub><a href="https://github.com/thalissakezia/AI-Data-Insight">Repositório</a> · <a href="https://thalissakezia-ai-data-insight-app-n6o1ns.streamlit.app/">Abrir o app</a></sub>
+</td>
+<td valign="top">
+<a href="https://github.com/thalissakezia/otimizador-de-precos-ia"><img src="assets/cards/card-precos.svg" alt="Preço Certo: calculadora de preço e margem para pequenos vendedores. HTML, CSS e JavaScript. Publicado." width="100%"></a>
+<br><sub><a href="https://github.com/thalissakezia/otimizador-de-precos-ia">Repositório</a> · <a href="https://thalissakezia.github.io/otimizador-de-precos-ia/">Abrir a calculadora</a></sub>
+</td>
 </tr>
 <tr>
-<td><a href="https://github.com/thalissakezia/thalissa-job-radar"><img src="assets/card-job-radar.svg" alt="Job Radar" width="100%"></a></td>
-<td><a href="https://github.com/thalissakezia/editor-pdf"><img src="assets/card-editor-pdf.svg" alt="Editor de PDF" width="100%"></a></td>
+<td valign="top">
+<a href="https://github.com/thalissakezia/thalissa-job-radar"><img src="assets/cards/card-job-radar.svg" alt="Job Radar: pipeline que coleta, padroniza e pontua vagas. Python, GitHub Actions. Em uso, em evolução." width="100%"></a>
+<br><sub><a href="https://github.com/thalissakezia/thalissa-job-radar">Repositório</a></sub>
+</td>
+<td valign="top">
+<a href="https://github.com/thalissakezia/editor-pdf"><img src="assets/cards/card-editor-pdf.svg" alt="Editor de PDF com a mesma fonte: troca textos mantendo fonte, tamanho e cor. JavaScript, PWA, Python. Publicado." width="100%"></a>
+<br><sub><a href="https://github.com/thalissakezia/editor-pdf">Repositório</a> · <a href="https://thalissakezia.github.io/editor-pdf/">Abrir o editor</a></sub>
+</td>
 </tr>
 </table>
 
-<details>
-<summary><b>Como eu trabalho com dados</b> (clique para abrir)</summary>
-<br>
+<p align="center"><a href="https://thalissakezia.github.io/portfolio/#projetos">Ver os projetos com detalhes no portfólio →</a></p>
 
-1. **Confiro o dado primeiro:** tipos, valores ausentes, linhas repetidas e totais que batem com a origem.
-2. **Calculo o indicador** que responde à pergunta do negócio, e não o contrário.
-3. **Monto o relatório ou o painel** e deixo claro o que o dado não permite afirmar.
+### Ferramentas
 
-</details>
+| Área | Ferramenta | Nível |
+|---|---|---|
+| Planilhas | Excel: fórmulas, tabelas dinâmicas, PROCV e PROCX | Intermediário |
+| BI | Power BI: dashboards, filtros e indicadores | Básico, em formação (CECIERJ) |
+| Banco de dados | SQL: consultas e manipulação de dados | Básico |
+| Programação | Python, pandas, Matplotlib, Seaborn | Uso prático em projetos |
+| Apps e automação | Streamlit, GitHub Actions | Uso prático em projetos |
+| IA e modelos | scikit-learn, LangChain, API da Groq | Uso prático em projetos |
+| Web | HTML, CSS, JavaScript | Uso prático em projetos |
 
-<details>
-<summary><b>Formação</b></summary>
-<br>
+<sub>“Uso prático em projetos” significa que usei a ferramenta nos projetos acima, não que tenho domínio profissional dela.</sub>
 
-- Pós-graduação em Business Intelligence, Big Data e Inteligência Artificial · Universidade Focus · 2025
-- Análise e Desenvolvimento de Sistemas · Universidade Estácio de Sá
+### Formação
+
+- **Pós-graduação em Business Intelligence, Big Data e Inteligência Artificial** · Universidade Focus · 2025
+- **Análise e Desenvolvimento de Sistemas** · Universidade Estácio de Sá
 - Oracle Next Education (ONE): Data Science e IA · Alura · 2025
 - Power BI e Análise de Dados · CECIERJ · em andamento
 
-</details>
+### Contato
+
+[Portfólio](https://thalissakezia.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/thalissakezia) · [Currículo](https://thalissakezia.github.io) · [thalissakezia.ti@gmail.com](mailto:thalissakezia.ti@gmail.com)
 
 <details>
 <summary><b>Outros projetos</b></summary>
@@ -57,15 +96,17 @@ Trabalhei com rotina administrativa e vendas na RealJF Soluções Financeiras (2
 
 </details>
 
-## Atividade
+<details>
+<summary><b>Atividade no GitHub</b></summary>
+<br>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/thalissakezia/thalissakezia/output/painel.svg" alt="Painel de atividade: contribuições, sequência de dias e linguagens" width="100%">
-</p>
+<img src="https://raw.githubusercontent.com/thalissakezia/thalissakezia/output/painel.svg" alt="Painel de atividade: contribuições, sequência de dias e linguagens" width="100%">
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thalissakezia/thalissakezia/output/cobrinha-escuro.svg">
-    <img src="https://raw.githubusercontent.com/thalissakezia/thalissakezia/output/cobrinha.svg" alt="Cobrinha comendo o gráfico de contribuições" width="100%">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thalissakezia/thalissakezia/output/cobrinha-escuro.svg">
+  <img src="https://raw.githubusercontent.com/thalissakezia/thalissakezia/output/cobrinha.svg" alt="Gráfico de contribuições do último ano" width="100%">
+</picture>
+
+<sub>Gerados todo dia por <code>.github/workflows/perfil.yml</code> com dados públicos do GitHub, sem serviços de terceiros.</sub>
+
+</details>

@@ -1,1 +1,4 @@
 dist/
+identidade/.fontes/
+node_modules/
+portfolio/dist/

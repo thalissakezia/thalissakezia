@@ -26,8 +26,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/cobrinha.svg?color_snake=#c94f7c&color_dots=#f3e9ee,#f9d3e0,#f4a6bf,#e0789f,#c94f7c
-            dist/cobrinha-escuro.svg?palette=github-dark&color_snake=#f4a6bf&color_dots=#161b22,#4a2a3a,#7a3d5a,#b45a82,#f4a6bf
+            dist/cobrinha.svg?color_snake=#1D9F89&color_dots=#E3EAE9,#B9E9DB,#7FDCC1,#1D9F89,#123A35
+            dist/cobrinha-escuro.svg?palette=github-dark&color_snake=#48F0C1&color_dots=#171D20,#123A35,#1D6B5E,#1D9F89,#48F0C1
 
       - name: Painel de atividade
         env:
