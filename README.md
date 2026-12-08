@@ -50,8 +50,8 @@ Antes disso, trabalhei com rotina administrativa e vendas na RealJF Soluções F
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/thalissakezia/thalissa-job-radar"><img src="assets/cards/card-job-radar.svg" alt="Job Radar: pipeline que coleta, padroniza e pontua vagas. Python, GitHub Actions. Em uso, em evolução." width="100%"></a>
-<br><sub><a href="https://github.com/thalissakezia/thalissa-job-radar">Repositório</a> · <a href="https://thalissakezia.github.io/thalissa-job-radar/">Ver a página</a></sub>
+<a href="https://github.com/thalissakezia/thalissa-job-radar"><img src="assets/cards/card-job-radar.svg" alt="Job Radar: buscador gratuito de vagas recentes ordenadas pela compatibilidade com o currículo. Python, JavaScript, GitHub Actions. Publicado." width="100%"></a>
+<br><sub><a href="https://github.com/thalissakezia/thalissa-job-radar">Repositório</a> · <a href="https://thalissakezia.github.io/thalissa-job-radar/">Abrir o buscador</a></sub>
 </td>
 <td valign="top">
 <a href="https://github.com/thalissakezia/editor-pdf"><img src="assets/cards/card-editor-pdf.svg" alt="Editor de PDF com a mesma fonte: troca textos mantendo fonte, tamanho e cor. JavaScript, PWA, Python. Publicado." width="100%"></a>

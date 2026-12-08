@@ -140,33 +140,37 @@
   {
     "slug": "job-radar",
     "nome": "Job Radar",
-    "resumo": "Pipeline que coleta vagas de quatro fontes, padroniza os campos, remove repetidas e calcula a compatibilidade com cada perfil de currículo.",
-    "problema": "Buscar vagas em várias plataformas todos os dias gera resultados repetidos e não diz qual versão do currículo combina com cada vaga.",
-    "objetivo": "Automatizar a coleta e entregar um relatório só com vagas novas, com uma nota de compatibilidade e o nível de confiança dessa nota.",
+    "resumo": "Buscador gratuito de vagas recentes: envie o currículo e veja as vagas ordenadas pela compatibilidade com o seu perfil.",
+    "problema": "Procurar vagas em vários sites todos os dias gera resultados repetidos e não mostra quais combinam de verdade com o currículo de cada pessoa.",
+    "objetivo": "Comparar o perfil da pessoa com vagas publicadas nos últimos 30 dias e mostrar a compatibilidade de cada uma, com pontos atendidos e lacunas, sem enviar o currículo para servidor.",
     "funcionalidades": [
-      "Coleta de Gupy, FreeHire, LinkedIn e Indeed.",
-      "Padronização de modalidade, salário e cidade, e remoção de vagas repetidas.",
-      "Indicador de compatibilidade com pontos atendidos e lacunas; confiança baixa quando a descrição vem incompleta.",
-      "Execução automática três vezes ao dia pelo GitHub Actions, com testes antes de cada execução."
+      "Coleta automática duas vezes por dia (GitHub Actions) de APIs públicas de vagas, com remoção de repetidas e de e-mails e telefones das descrições.",
+      "Lê o currículo em PDF no próprio navegador (PDF.js), o GitHub pela API pública e, se a pessoa quiser, o texto ou PDF do LinkedIn.",
+      "Compatibilidade calculada no navegador: competências reconhecidas por vocabulário bilíngue, semelhança de texto (TF-IDF), cargo desejado e nível.",
+      "Vagas com pouca descrição têm a nota limitada e aparecem com confiança baixa.",
+      "O radar pessoal original, com coleta de quatro fontes e relatório três vezes ao dia, continua no repositório com o próprio painel."
     ],
     "tecnologias": [
       "Python",
-      "requests",
-      "python-jobspy",
+      "JavaScript",
+      "PDF.js",
+      "TF-IDF",
       "GitHub Actions",
-      "pytest"
+      "unittest"
     ],
     "contexto": null,
     "repo": "https://github.com/thalissakezia/thalissa-job-radar",
     "demo": "https://thalissakezia.github.io/thalissa-job-radar/",
-    "demoNota": null,
+    "demoNota": "O currículo é lido no navegador e não é enviado nem guardado em lugar nenhum.",
     "status": {
-      "rotulo": "Em uso, em evolução",
-      "tipo": "evolucao"
+      "rotulo": "Publicado",
+      "tipo": "online"
     },
     "categoria": "Automação e ETL",
-    "imagem": null,
-    "card": "card-job-radar"
+    "imagem": "images/job-radar.webp",
+    "card": "card-job-radar",
+    "imagemPequena": "images/job-radar-640.webp",
+    "imagemAlt": "Capa do Job Radar: vagas recentes que combinam com o seu perfil, com campos para currículo, GitHub e LinkedIn"
   },
   {
     "slug": "editor-pdf",

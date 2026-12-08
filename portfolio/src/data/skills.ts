@@ -60,7 +60,7 @@ export const categorias: Categoria[] = [
       { nome: "Python", nivel: "pratica", detalhe: "Scripts, análises e aplicativos de dados.", evidencia: "Todos os projetos de dados" },
       { nome: "Streamlit", nivel: "pratica", detalhe: "Aplicativos web de dados publicados.", evidencia: "Notas fiscais · AI Data Insight" },
       { nome: "GitHub Actions", nivel: "pratica", detalhe: "Rotina automática com testes antes de cada execução.", evidencia: "Job Radar" },
-      { nome: "HTML, CSS e JavaScript", nivel: "pratica", detalhe: "Painéis e ferramentas que rodam no navegador.", evidencia: "Preço Certo · Editor de PDF · painel de Lojas" },
+      { nome: "HTML, CSS e JavaScript", nivel: "pratica", detalhe: "Painéis e ferramentas que rodam no navegador.", evidencia: "Preço Certo · Editor de PDF · Job Radar · painel de Lojas" },
     ],
   },
   {
